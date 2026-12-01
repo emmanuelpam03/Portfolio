@@ -1,43 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Portfolio — Next.js Web App
 
-## Getting Started
+An earlier version of my personal portfolio. I built this project to experiment with presenting my work and building a portfolio backed by server-side data and integrations.
 
-First, run the development server:
+This is separate from my [current portfolio and CMS](https://github.com/emmanuelpam03/My_Portfolio).
 
+## Tech stack
+- Next.js and React
+- Tailwind CSS
+- Neon PostgreSQL client
+- Zod validation
+- Resend for email-related functionality
+- Motion and Lucide icons
+
+## Project structure
+- `app/`: pages, components, server actions, and related logic
+- `assets/` and `public/`: images and static files
+- `scripts/`: setup utilities
+
+## Run locally
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+git clone https://github.com/emmanuelpam03/Portfolio.git
+cd Portfolio
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
+Open **http://localhost:3000**. External-service features may need database or email configuration; supply your own credentials privately.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Why I built it
+This project helped me experiment with the structure and functionality of a developer portfolio. I later used that experience to build a more complete portfolio with content management.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-## VS Code (SQLTools)
-
-This repo ignores `.vscode/settings.json` because it can contain local database connection details.
-
-- Create `.vscode/settings.json` locally (it is gitignored)
-- Fill in the `${env:...}` placeholders via environment variables (recommended), a secure secret store, or replace them locally
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[This repository](https://github.com/emmanuelpam03/Portfolio) · [Current portfolio](https://emmanuelpam.work)
